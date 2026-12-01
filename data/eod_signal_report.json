@@ -1,54 +1,54 @@
 {
   "data_status": "RESEARCH_CLOSE_TO_CLOSE_ONLY",
-  "last_date": "2026-11-27",
+  "last_date": "2026-11-30",
   "min_sample": 30,
   "min_independent_signal_dates": 10,
   "groups": [
     {
       "style": "EARLY_STRENGTH_WATCH",
       "horizon_sessions": 1,
+      "completed_samples": 259,
+      "independent_signal_dates": 9,
+      "sufficient_sample": false,
+      "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
+    },
+    {
+      "style": "EARLY_STRENGTH_WATCH",
+      "horizon_sessions": 2,
+      "completed_samples": 235,
+      "independent_signal_dates": 8,
+      "sufficient_sample": false,
+      "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
+    },
+    {
+      "style": "EARLY_STRENGTH_WATCH",
+      "horizon_sessions": 5,
+      "completed_samples": 145,
+      "independent_signal_dates": 5,
+      "sufficient_sample": false,
+      "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
+    },
+    {
+      "style": "EXTENDED_OR_BREAKOUT_WATCH",
+      "horizon_sessions": 1,
       "completed_samples": 229,
-      "independent_signal_dates": 8,
-      "sufficient_sample": false,
-      "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
-    },
-    {
-      "style": "EARLY_STRENGTH_WATCH",
-      "horizon_sessions": 2,
-      "completed_samples": 205,
-      "independent_signal_dates": 7,
-      "sufficient_sample": false,
-      "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
-    },
-    {
-      "style": "EARLY_STRENGTH_WATCH",
-      "horizon_sessions": 5,
-      "completed_samples": 115,
-      "independent_signal_dates": 4,
-      "sufficient_sample": false,
-      "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
-    },
-    {
-      "style": "EXTENDED_OR_BREAKOUT_WATCH",
-      "horizon_sessions": 1,
-      "completed_samples": 199,
-      "independent_signal_dates": 8,
+      "independent_signal_dates": 9,
       "sufficient_sample": false,
       "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
     },
     {
       "style": "EXTENDED_OR_BREAKOUT_WATCH",
       "horizon_sessions": 2,
-      "completed_samples": 172,
-      "independent_signal_dates": 7,
+      "completed_samples": 202,
+      "independent_signal_dates": 8,
       "sufficient_sample": false,
       "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
     },
     {
       "style": "EXTENDED_OR_BREAKOUT_WATCH",
       "horizon_sessions": 5,
-      "completed_samples": 93,
-      "independent_signal_dates": 4,
+      "completed_samples": 123,
+      "independent_signal_dates": 5,
       "sufficient_sample": false,
       "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
     },
@@ -71,8 +71,8 @@
     {
       "style": "PANIC_REVERSAL_WATCH",
       "horizon_sessions": 5,
-      "completed_samples": 2,
-      "independent_signal_dates": 1,
+      "completed_samples": 3,
+      "independent_signal_dates": 2,
       "sufficient_sample": false,
       "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
     }
