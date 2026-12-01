@@ -1,54 +1,58 @@
 {
   "data_status": "RESEARCH_CLOSE_TO_CLOSE_ONLY",
-  "last_date": "2026-11-30",
+  "last_date": "2026-12-01",
   "min_sample": 30,
   "min_independent_signal_dates": 10,
   "groups": [
     {
       "style": "EARLY_STRENGTH_WATCH",
       "horizon_sessions": 1,
-      "completed_samples": 259,
+      "completed_samples": 289,
+      "independent_signal_dates": 10,
+      "sufficient_sample": true,
+      "mean_close_return_pct": -0.092,
+      "median_close_return_pct": -0.26,
+      "positive_close_fraction": 0.4083
+    },
+    {
+      "style": "EARLY_STRENGTH_WATCH",
+      "horizon_sessions": 2,
+      "completed_samples": 265,
       "independent_signal_dates": 9,
       "sufficient_sample": false,
       "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
     },
     {
       "style": "EARLY_STRENGTH_WATCH",
-      "horizon_sessions": 2,
-      "completed_samples": 235,
-      "independent_signal_dates": 8,
-      "sufficient_sample": false,
-      "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
-    },
-    {
-      "style": "EARLY_STRENGTH_WATCH",
       "horizon_sessions": 5,
-      "completed_samples": 145,
-      "independent_signal_dates": 5,
+      "completed_samples": 175,
+      "independent_signal_dates": 6,
       "sufficient_sample": false,
       "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
     },
     {
       "style": "EXTENDED_OR_BREAKOUT_WATCH",
       "horizon_sessions": 1,
-      "completed_samples": 229,
+      "completed_samples": 259,
+      "independent_signal_dates": 10,
+      "sufficient_sample": true,
+      "mean_close_return_pct": -0.219,
+      "median_close_return_pct": -0.751,
+      "positive_close_fraction": 0.4324
+    },
+    {
+      "style": "EXTENDED_OR_BREAKOUT_WATCH",
+      "horizon_sessions": 2,
+      "completed_samples": 232,
       "independent_signal_dates": 9,
       "sufficient_sample": false,
       "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
     },
     {
       "style": "EXTENDED_OR_BREAKOUT_WATCH",
-      "horizon_sessions": 2,
-      "completed_samples": 202,
-      "independent_signal_dates": 8,
-      "sufficient_sample": false,
-      "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
-    },
-    {
-      "style": "EXTENDED_OR_BREAKOUT_WATCH",
       "horizon_sessions": 5,
-      "completed_samples": 123,
-      "independent_signal_dates": 5,
+      "completed_samples": 153,
+      "independent_signal_dates": 6,
       "sufficient_sample": false,
       "reason": "INSUFFICIENT_SAMPLES_OR_SIGNAL_DATES"
     },
