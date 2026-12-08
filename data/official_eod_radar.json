@@ -640,7 +640,7 @@
         "style": "EARLY_STRENGTH_WATCH",
         "watch_eligible": false,
         "entry_confirmed": false,
-        "technical_score_out_of_85": 29.12,
+        "technical_score_out_of_85": 29.31,
         "fundamental_score": null,
         "weights": {
           "risk_reward": 30,
@@ -899,6 +899,39 @@
         "disclaimer": "EOD-only hypothetical setup, not an executable buy signal."
       },
       {
+        "symbol": "2324",
+        "name": "仁寶",
+        "style": "EARLY_STRENGTH_WATCH",
+        "watch_eligible": false,
+        "entry_confirmed": false,
+        "technical_score_out_of_85": 26.43,
+        "fundamental_score": null,
+        "weights": {
+          "risk_reward": 30,
+          "location": 25,
+          "price_structure": 20,
+          "fundamental": 15,
+          "liquidity": 10
+        },
+        "reference_close": 25.55,
+        "scenario_stop": null,
+        "scenario_target_prior_close": null,
+        "scenario_rr": null,
+        "close_strength": 0.913,
+        "range_pct": 4.5,
+        "reasons": [
+          "NO_MULTIDAY_BREAKOUT_CONFIRMATION"
+        ],
+        "needs": [
+          "LIVE_QUOTE",
+          "LIVE_VWAP",
+          "VOLUME_CONFIRMATION",
+          "MULTIDAY_HISTORY",
+          "FUNDAMENTAL_VERIFICATION"
+        ],
+        "disclaimer": "EOD-only hypothetical setup, not an executable buy signal."
+      },
+      {
         "symbol": "5351",
         "name": "鈺創",
         "style": "EARLY_STRENGTH_WATCH",
@@ -952,39 +985,6 @@
         "scenario_rr": null,
         "close_strength": 0.765,
         "range_pct": 6.72,
-        "reasons": [
-          "NO_MULTIDAY_BREAKOUT_CONFIRMATION"
-        ],
-        "needs": [
-          "LIVE_QUOTE",
-          "LIVE_VWAP",
-          "VOLUME_CONFIRMATION",
-          "MULTIDAY_HISTORY",
-          "FUNDAMENTAL_VERIFICATION"
-        ],
-        "disclaimer": "EOD-only hypothetical setup, not an executable buy signal."
-      },
-      {
-        "symbol": "1216",
-        "name": "統一",
-        "style": "EARLY_STRENGTH_WATCH",
-        "watch_eligible": false,
-        "entry_confirmed": false,
-        "technical_score_out_of_85": 25.85,
-        "fundamental_score": null,
-        "weights": {
-          "risk_reward": 30,
-          "location": 25,
-          "price_structure": 20,
-          "fundamental": 15,
-          "liquidity": 10
-        },
-        "reference_close": 77.8,
-        "scenario_stop": null,
-        "scenario_target_prior_close": null,
-        "scenario_rr": null,
-        "close_strength": 1.0,
-        "range_pct": 2.7,
         "reasons": [
           "NO_MULTIDAY_BREAKOUT_CONFIRMATION"
         ],
@@ -2027,7 +2027,7 @@
     "scoring_note": "Technical-only /85, fundamental /15 UNKNOWN; no live entry confirmed."
   },
   "scan_date": "2026-12-08",
-  "generated_at": "2026-12-08T16:35:47+08:00",
+  "generated_at": "2026-12-09T07:44:43+08:00",
   "source": "TWSE_TPEX_OFFICIAL_EOD",
   "data_status": "OFFICIAL_EOD_WATCH_ONLY",
   "intraday": false,
@@ -2041,8 +2041,8 @@
     "TPEx": 855
   },
   "total_stocks": 1934,
-  "liquid_count": 362,
-  "strong_close_count": 79,
+  "liquid_count": 364,
+  "strong_close_count": 80,
   "top_strong_close": [
     {
       "symbol": "1476",
@@ -2079,8 +2079,8 @@
       "change": 150.0,
       "high": 1655.0,
       "low": 1415.0,
-      "value": 7326480530.0,
-      "volume": 4671397.0,
+      "value": 7370125530.0,
+      "volume": 4700397.0,
       "close_strength": 1.0
     },
     {
@@ -2172,6 +2172,19 @@
       "low": 41.55,
       "value": 315739516.0,
       "volume": 7050121.0,
+      "close_strength": 1.0
+    },
+    {
+      "symbol": "7689",
+      "name": "大鵬科CLMX",
+      "market": "TWSE",
+      "close": 138.5,
+      "change_pct": 9.92,
+      "change": 12.5,
+      "high": 138.5,
+      "low": 127.5,
+      "value": 226387244.0,
+      "volume": 1747238.0,
       "close_strength": 1.0
     },
     {
@@ -2417,22 +2430,9 @@
       "change": 49.0,
       "high": 665.0,
       "low": 598.0,
-      "value": 2378443709.0,
-      "volume": 3680618.0,
+      "value": 2424318939.0,
+      "volume": 3751618.0,
       "close_strength": 0.836
-    },
-    {
-      "symbol": "5309",
-      "name": "系統電",
-      "market": "TPEx",
-      "close": 47.6,
-      "change_pct": 8.06,
-      "change": 3.55,
-      "high": 48.3,
-      "low": 42.9,
-      "value": 168105717.0,
-      "volume": 3606259.0,
-      "close_strength": 0.87
     }
   ],
   "top_next_day_watch": [
@@ -2510,8 +2510,8 @@
       "change": 49.0,
       "high": 665.0,
       "low": 598.0,
-      "value": 2378443709.0,
-      "volume": 3680618.0,
+      "value": 2424318939.0,
+      "volume": 3751618.0,
       "close_strength": 0.836
     },
     {
@@ -2827,7 +2827,7 @@
       "close_strength": 0.735
     }
   ],
-  "early_stage_count": 33,
+  "early_stage_count": 34,
   "top_early_stage": [
     {
       "symbol": "6770",
@@ -2994,8 +2994,8 @@
       "change": 100.0,
       "high": 2975.0,
       "low": 2665.0,
-      "value": 16206785665.0,
-      "volume": 5688877.0,
+      "value": 16227163855.0,
+      "volume": 5695877.0,
       "close_strength": 0.919
     },
     {
@@ -3020,8 +3020,8 @@
       "change": 0.9,
       "high": 25.65,
       "low": 24.5,
-      "value": 519219437.0,
-      "volume": 20511291.0,
+      "value": 599539037.0,
+      "volume": 24129291.0,
       "close_strength": 0.913
     },
     {
@@ -3215,8 +3215,8 @@
       "change": 45.0,
       "high": 2650.0,
       "low": 2440.0,
-      "value": 8704917085.0,
-      "volume": 3371974.0,
+      "value": 8800007085.0,
+      "volume": 3408974.0,
       "close_strength": 0.833
     }
   ],
@@ -6782,8 +6782,8 @@
       "change": 3.0,
       "high": 218.0,
       "low": 211.0,
-      "value": 6645564839.0,
-      "volume": 30781989.0,
+      "value": 6743116769.0,
+      "volume": 31232989.0,
       "close_strength": 0.857
     },
     {
@@ -6821,8 +6821,8 @@
       "change": 0.9,
       "high": 25.65,
       "low": 24.5,
-      "value": 519219437.0,
-      "volume": 20511291.0,
+      "value": 599539037.0,
+      "volume": 24129291.0,
       "close_strength": 0.913
     },
     {
@@ -6873,8 +6873,8 @@
       "change": -10.0,
       "high": 2150.0,
       "low": 2105.0,
-      "value": 82125542975.0,
-      "volume": 38580502.0,
+      "value": 83293082252.0,
+      "volume": 39129002.0,
       "close_strength": 0.556
     },
     {
@@ -7432,8 +7432,8 @@
       "change": 49.0,
       "high": 665.0,
       "low": 598.0,
-      "value": 2378443709.0,
-      "volume": 3680618.0,
+      "value": 2424318939.0,
+      "volume": 3751618.0,
       "close_strength": 0.836
     },
     {
@@ -7939,8 +7939,8 @@
       "change": 50.0,
       "high": 3865.0,
       "low": 3660.0,
-      "value": 30606518065.0,
-      "volume": 8094263.0,
+      "value": 32635913065.0,
+      "volume": 8641263.0,
       "close_strength": 0.561
     },
     {
@@ -8953,8 +8953,8 @@
       "change": -0.5,
       "high": 44.95,
       "low": 43.85,
-      "value": 1132034949.0,
-      "volume": 25530172.0,
+      "value": 1154199189.0,
+      "volume": 26031172.0,
       "close_strength": 0.364
     },
     {
@@ -9564,8 +9564,8 @@
       "change": -1.6,
       "high": 38.8,
       "low": 37.2,
-      "value": 1398434900.0,
-      "volume": 37221557.0,
+      "value": 1421376450.0,
+      "volume": 37810557.0,
       "close_strength": 0.094
     },
     {
@@ -9876,8 +9876,8 @@
       "change": 125.0,
       "high": 4335.0,
       "low": 3990.0,
-      "value": 5646961415.0,
-      "volume": 1346303.0,
+      "value": 5745481415.0,
+      "volume": 1370303.0,
       "close_strength": 0.696
     },
     {
@@ -9967,8 +9967,8 @@
       "change": 45.0,
       "high": 2650.0,
       "low": 2440.0,
-      "value": 8704917085.0,
-      "volume": 3371974.0,
+      "value": 8800007085.0,
+      "volume": 3408974.0,
       "close_strength": 0.833
     },
     {
@@ -10214,8 +10214,8 @@
       "change": -33.0,
       "high": 695.0,
       "low": 648.0,
-      "value": 21772151726.0,
-      "volume": 32281209.0,
+      "value": 21789823406.0,
+      "volume": 32307209.0,
       "close_strength": 0.617
     },
     {
@@ -10955,8 +10955,8 @@
       "change": -70.0,
       "high": 6680.0,
       "low": 6155.0,
-      "value": 14222069065.0,
-      "volume": 2207957.0,
+      "value": 14525689065.0,
+      "volume": 2254957.0,
       "close_strength": 0.448
     },
     {
@@ -10994,8 +10994,8 @@
       "change": 1.15,
       "high": 34.7,
       "low": 32.5,
-      "value": 2687680226.0,
-      "volume": 79377812.0,
+      "value": 2731108226.0,
+      "volume": 80697812.0,
       "close_strength": 0.705
     },
     {
@@ -11566,8 +11566,8 @@
       "change": -4.0,
       "high": 541.0,
       "low": 520.0,
-      "value": 8856570290.0,
-      "volume": 16653238.0,
+      "value": 8875051330.0,
+      "volume": 16687238.0,
       "close_strength": 0.857
     },
     {
@@ -13178,8 +13178,8 @@
       "change": 0.1,
       "high": 95.2,
       "low": 93.4,
-      "value": 601894709.0,
-      "volume": 6384822.0,
+      "value": 637804959.0,
+      "volume": 6763822.0,
       "close_strength": 0.389
     },
     {
@@ -14608,8 +14608,8 @@
       "change": 65.0,
       "high": 1525.0,
       "low": 1405.0,
-      "value": 5304717385.0,
-      "volume": 3572533.0,
+      "value": 5370957385.0,
+      "volume": 3618533.0,
       "close_strength": 0.833
     },
     {
@@ -15453,8 +15453,8 @@
       "change": 22.0,
       "high": 581.0,
       "low": 535.0,
-      "value": 180646416.0,
-      "volume": 318875.0,
+      "value": 499858715.0,
+      "volume": 875875.0,
       "close_strength": 0.826
     },
     {
@@ -15635,8 +15635,8 @@
       "change": 12.5,
       "high": 138.5,
       "low": 127.5,
-      "value": 19987244.0,
-      "volume": 147238.0,
+      "value": 226387244.0,
+      "volume": 1747238.0,
       "close_strength": 1.0
     },
     {
@@ -17260,8 +17260,8 @@
       "change": 0.3,
       "high": 25.7,
       "low": 25.0,
-      "value": 60784292.0,
-      "volume": 2388520.0,
+      "value": 660780292.0,
+      "volume": 26978520.0,
       "close_strength": 0.643
     },
     {
@@ -18235,8 +18235,8 @@
       "change": 150.0,
       "high": 1655.0,
       "low": 1415.0,
-      "value": 7326480530.0,
-      "volume": 4671397.0,
+      "value": 7370125530.0,
+      "volume": 4700397.0,
       "close_strength": 1.0
     },
     {
@@ -18807,8 +18807,8 @@
       "change": 3.0,
       "high": 274.5,
       "low": 260.5,
-      "value": 824367685.0,
-      "volume": 3064011.0,
+      "value": 843197685.0,
+      "volume": 3134011.0,
       "close_strength": 0.821
     },
     {
@@ -19691,8 +19691,8 @@
       "change": 100.0,
       "high": 2975.0,
       "low": 2665.0,
-      "value": 16206785665.0,
-      "volume": 5688877.0,
+      "value": 16227163855.0,
+      "volume": 5695877.0,
       "close_strength": 0.919
     },
     {
@@ -22785,8 +22785,8 @@
       "change": 0.05,
       "high": 33.1,
       "low": 29.3,
-      "value": 304548632.0,
-      "volume": 9635837.0,
+      "value": 326948632.0,
+      "volume": 10435837.0,
       "close_strength": 0.395
     },
     {
@@ -27764,8 +27764,8 @@
       "change": -90.0,
       "high": 1705.0,
       "low": 1650.0,
-      "value": 5933304615.0,
-      "volume": 3545399.0,
+      "value": 5949054615.0,
+      "volume": 3554399.0,
       "close_strength": 0.182
     },
     {
