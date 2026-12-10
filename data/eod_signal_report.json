@@ -1,68 +1,68 @@
 {
   "data_status": "RESEARCH_CLOSE_TO_CLOSE_ONLY",
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-10",
   "min_sample": 30,
   "min_independent_signal_dates": 10,
   "groups": [
     {
       "style": "EARLY_STRENGTH_WATCH",
       "horizon_sessions": 1,
-      "completed_samples": 469,
-      "independent_signal_dates": 16,
+      "completed_samples": 499,
+      "independent_signal_dates": 17,
       "sufficient_sample": true,
-      "mean_close_return_pct": -0.317,
-      "median_close_return_pct": -0.403,
-      "positive_close_fraction": 0.3795
+      "mean_close_return_pct": -0.205,
+      "median_close_return_pct": -0.289,
+      "positive_close_fraction": 0.4008
     },
     {
       "style": "EARLY_STRENGTH_WATCH",
       "horizon_sessions": 2,
-      "completed_samples": 444,
-      "independent_signal_dates": 15,
+      "completed_samples": 474,
+      "independent_signal_dates": 16,
       "sufficient_sample": true,
-      "mean_close_return_pct": -0.951,
-      "median_close_return_pct": -0.455,
-      "positive_close_fraction": 0.3964
+      "mean_close_return_pct": -0.833,
+      "median_close_return_pct": -0.438,
+      "positive_close_fraction": 0.4051
     },
     {
       "style": "EARLY_STRENGTH_WATCH",
       "horizon_sessions": 5,
-      "completed_samples": 354,
-      "independent_signal_dates": 12,
+      "completed_samples": 384,
+      "independent_signal_dates": 13,
       "sufficient_sample": true,
-      "mean_close_return_pct": -0.081,
-      "median_close_return_pct": -0.381,
-      "positive_close_fraction": 0.4322
+      "mean_close_return_pct": -0.557,
+      "median_close_return_pct": -0.731,
+      "positive_close_fraction": 0.4062
     },
     {
       "style": "EXTENDED_OR_BREAKOUT_WATCH",
       "horizon_sessions": 1,
-      "completed_samples": 439,
-      "independent_signal_dates": 16,
+      "completed_samples": 469,
+      "independent_signal_dates": 17,
       "sufficient_sample": true,
-      "mean_close_return_pct": -0.991,
-      "median_close_return_pct": -1.724,
-      "positive_close_fraction": 0.3713
+      "mean_close_return_pct": -0.738,
+      "median_close_return_pct": -1.399,
+      "positive_close_fraction": 0.3923
     },
     {
       "style": "EXTENDED_OR_BREAKOUT_WATCH",
       "horizon_sessions": 2,
-      "completed_samples": 412,
-      "independent_signal_dates": 15,
+      "completed_samples": 442,
+      "independent_signal_dates": 16,
       "sufficient_sample": true,
-      "mean_close_return_pct": -2.014,
-      "median_close_return_pct": -0.912,
-      "positive_close_fraction": 0.4126
+      "mean_close_return_pct": -1.841,
+      "median_close_return_pct": -0.858,
+      "positive_close_fraction": 0.4208
     },
     {
       "style": "EXTENDED_OR_BREAKOUT_WATCH",
       "horizon_sessions": 5,
-      "completed_samples": 320,
-      "independent_signal_dates": 12,
+      "completed_samples": 350,
+      "independent_signal_dates": 13,
       "sufficient_sample": true,
-      "mean_close_return_pct": 0.384,
-      "median_close_return_pct": -0.281,
-      "positive_close_fraction": 0.4906
+      "mean_close_return_pct": -0.659,
+      "median_close_return_pct": -2.016,
+      "positive_close_fraction": 0.4543
     },
     {
       "style": "PANIC_REVERSAL_WATCH",
