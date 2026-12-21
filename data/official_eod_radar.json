@@ -1,9 +1,9 @@
 {
-  "scan_date": "2026-12-17",
-  "generated_at": "2026-12-18T10:44:41.157201+08:00",
+  "scan_date": "2026-12-18",
+  "generated_at": "2026-12-21T10:39:52.859692+08:00",
   "source": "TWSE_TPEX_OFFICIAL_EOD",
   "data_status": "ERROR_OFFICIAL_EOD_NOT_AVAILABLE",
-  "error": "<urlopen error [Errno 104] Connection reset by peer>",
+  "error": "The read operation timed out",
   "top_next_day_watch": [],
   "top_strong_close": [],
   "top_early_stage": [],
