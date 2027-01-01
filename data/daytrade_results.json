@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T20:54:19+08:00",
-  "scan_date": "2026-12-31",
+  "generated_at": "2027-01-01T15:50:19+08:00",
+  "scan_date": "2027-01-01",
   "source": "error",
   "data_status": "ERROR_NO_LIVE_MARKET_DATA",
   "error": "MARKET_DATA_AUTH_FAILED HTTP 403: check FUGLE_API_KEY, plan access, and endpoint permissions",
